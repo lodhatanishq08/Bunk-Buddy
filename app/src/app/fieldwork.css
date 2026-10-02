@@ -1,0 +1,31 @@
+/* Scoped to the everyday workspace. Scrapbook retains its original palette. */
+.field-workspace,.login-layout{--ink:#ecece5;--muted:#a8aea4;--line:#394039;--surface:#252c28;--page:#1b211e;--blue:#c4b27d;--blue-soft:#373c30;color:var(--ink);background:var(--page);min-height:100vh;color-scheme:dark}
+.field-workspace .sidebar{background:#131915}.field-workspace .brand-mark,.login-layout .brand-mark{background:#b6a473;color:#182019;border-radius:4px}
+.field-workspace .nav-item{border-radius:4px}.field-workspace .nav-item.selected{background:#b9c098;color:#1c231d}
+.field-workspace .avatar{border-color:#353d34;background:#aab48f;color:#20261e}.field-workspace .breadcrumb,.field-workspace .eyebrow,.field-workspace .sub{color:#acb5a8}
+.field-workspace .card,.field-workspace .home-metrics button{background:#252c28;color:#ecece5;border-color:#3c453d;border-radius:5px}
+.field-workspace .home-feature{background:radial-gradient(ellipse at 85% 20%,#46533f,transparent 60%),#2b352d;border:1px solid #4a5746;border-radius:6px}
+.field-workspace .feature-copy h2{font-weight:750;letter-spacing:-1.6px}.field-workspace .feature-copy em,.login-layout .story-copy em{font-family:inherit;font-style:normal;font-weight:650;color:#bdc69f}
+.field-workspace .feature-copy p,.field-workspace .pill{color:#c1c7b8}.field-workspace .pill{border-color:#69735a;border-radius:3px}
+.field-workspace .btn,.login-layout .btn{background:#b7c08f;color:#1b241a;border-radius:4px;box-shadow:none;font-weight:700}
+.field-workspace .btn.secondary{background:#353e32;color:#dce1d2}.field-workspace .text-button{color:#d2bd87}
+.field-workspace .home-metrics small,.field-workspace .home-metrics p,.field-workspace .home-task small,.field-workspace .task-note{color:#b1baae}
+.field-workspace .home-metrics strong{font-size:clamp(18px,2vw,27px);font-weight:650}.field-workspace .reflection-teaser{background:#343e30;border:1px solid #526047;border-radius:5px}
+.field-workspace .reflection-teaser h2{font-family:inherit;font-weight:650}.field-workspace .reflection-teaser p{color:#c0c8b6}
+.field-workspace input,.field-workspace select,.field-workspace textarea,.login-layout input{background:#1c241f;color:#e9ede3;border-color:#56604e;border-radius:4px}
+.field-workspace input::placeholder,.field-workspace textarea::placeholder{color:#9fa995}.field-workspace input[type=checkbox]{accent-color:#b7c08f}
+.field-workspace .badge{background:#3c4835;color:#d2dcbe}.field-workspace .priority.High{background:#593d2e;color:#f6cfab}.field-workspace .priority.Medium{background:#474733;color:#e1dfae}.field-workspace .priority.Low{background:#314938;color:#c0d9b5}
+.field-workspace .paper-note{background:#bdb496;color:#293025;font-family:inherit;font-style:normal;font-size:14px;transform:rotate(3deg)}
+.field-workspace .quiet-journal{background:#222a25;color:#e7e9df;border:1px solid #3d473c;border-radius:5px;box-shadow:none}
+.field-workspace .quiet-journal h1{font-family:inherit;font-weight:600;color:#e7e9df}.field-workspace .quiet-journal textarea{background:transparent;color:#e7e9df}.field-workspace .quiet-journal p,.field-workspace .quiet-journal footer,.field-workspace .journal-tools{color:#b3bca9}
+.field-workspace .tape-room{--mood-bg:#252c27;--mood-ink:#e8e9df;--mood-soft:#b2baa7;--mood-accent:#c6b681;--mood-card:#30392f;--mood-line:#59624e;--mood-glow:#404d38;border-radius:6px}
+.field-workspace .tape-room.theme-romcom,.field-workspace .tape-room.theme-romance{--mood-bg:#322526;--mood-ink:#eee0d4;--mood-soft:#c8afa4;--mood-accent:#d4ac76;--mood-card:#423030;--mood-line:#76564c;--mood-glow:#624035;background-image:radial-gradient(ellipse at top,#644036,transparent 70%)}
+.field-workspace .tape-room.theme-thriller,.field-workspace .tape-room.theme-mystery{--mood-bg:#202321;--mood-glow:#414337;--mood-accent:#c1ae75}
+.field-workspace .tape-room.theme-sci-fi{--mood-bg:#20282a;--mood-glow:#3d5150;--mood-accent:#adc4bb}
+.field-workspace .tape-room.theme-comedy{--mood-bg:#332e22;--mood-glow:#625535;--mood-accent:#dfc582}
+.field-workspace .tape-room.theme-animation{--mood-bg:#293328;--mood-glow:#485e3b;--mood-accent:#c3ce8b}
+.field-workspace .tape-room.theme-drama{--mood-bg:#302923;--mood-glow:#554438;--mood-accent:#d0b594}
+.field-workspace .movie-heading h1,.field-workspace .movie-heading h1 em{font-family:inherit;font-style:normal;font-weight:650}.field-workspace .tape-room .btn{background:var(--mood-accent);color:var(--mood-bg)}
+.login-layout .login-story{background:radial-gradient(ellipse at bottom right,#46533c,#18211b 65%)}.login-layout .login-side{background:#222923}.login-layout .login-box{color:#e5e9dd}.login-layout .sub,.login-layout .eyebrow,.login-layout .login-footnote{color:#adb7a1}
+.login-layout .demo-credentials{background:#30382c;border-color:#667052;border-radius:4px}.login-layout .demo-credentials code,.login-layout .demo-credentials small{color:#d2d8c1}.login-layout .paper-note{background:#c1b795;color:#283023;font-style:normal}.login-layout .login-desk .notebook{background:linear-gradient(95deg,#263328,#536346);color:#e4debe}
+@media(max-width:760px){.field-workspace .home-metrics{grid-template-columns:1fr}.field-workspace .home-metrics strong{font-size:23px}.field-workspace .home-metrics button{padding:18px}}

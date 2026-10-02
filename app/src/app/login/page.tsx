@@ -1,0 +1,16 @@
+"use client";
+import { FormEvent, useState } from "react";
+export default function LoginPage() {
+  const [error,setError] = useState("");
+  const [pending,setPending] = useState(false);
+  async function submit(event:FormEvent<HTMLFormElement>) {
+    event.preventDefault(); setPending(true); setError("");
+    try {
+      const response = await fetch("/api/demo-session",{method:"POST",body:new FormData(event.currentTarget)});
+      if (!response.ok) { setError("That email or password is incorrect. Try the demo credentials below."); return; }
+      window.location.assign("/");
+    } catch { setError("Could not connect. Please try again."); }
+    finally { setPending(false); }
+  }
+  return <main className="login-layout"><section className="login-story"><div className="brand"><span className="brand-mark">b.</span>bunkbuddy</div><div className="story-copy"><span className="pill">FOCUS. CREATE. UNWIND.</span><h1>A little focus.<br /><em>A lot more freedom.</em></h1><p>Your plans, your thoughts, your downtime.<br />One space to make it all feel lighter.</p></div><div className="desk-scene login-desk" aria-hidden="true"><div className="notebook"><span>THE DAILY<br />EDIT.</span><small>ONE DAY AT A TIME</small></div><div className="pencil" /><div className="coffee"><div /></div><div className="paper-note">make today<br />a good one.</div></div><span className="story-footer">BUILT AROUND YOUR EVERYDAY.</span></section><section className="login-side"><div className="login-box"><span className="eyebrow">YOUR PERSONAL WORKSPACE</span><h2>Good to see you.</h2><p className="sub">Log in and pick up where you left off.</p><form onSubmit={submit} className="login-form"><div className="field"><label htmlFor="email">Email address</label><input id="email" name="email" type="email" autoComplete="username" placeholder="you@example.com" required /></div><div className="field"><label htmlFor="password">Password</label><input id="password" name="password" type="password" autoComplete="current-password" placeholder="Enter your password" required /></div><button className="btn" disabled={pending}>{pending ? "Signing in…" : "Enter my space ↗"}</button>{error && <p role="alert" className="error">{error}</p>}</form><div className="demo-credentials"><span className="eyebrow">TRY THE DEMO</span><p>Email <code>demo@bunkbuddy.test</code></p><p>Password <code>BunkBuddy@123</code></p><small>Shared test account. Demo data stays in this browser.</small></div><p className="login-footnote">A little more intention. A little less overwhelm.</p></div></section></main>;
+}

@@ -1,0 +1,811 @@
+[
+  {
+    "id": "v2-fairies-1",
+    "name": "Rose fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 0,
+    "row": 0
+  },
+  {
+    "id": "v2-fairies-2",
+    "name": "Primrose fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 1,
+    "row": 0
+  },
+  {
+    "id": "v2-fairies-3",
+    "name": "Moon fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 2,
+    "row": 0
+  },
+  {
+    "id": "v2-fairies-4",
+    "name": "Bluebell fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 3,
+    "row": 0
+  },
+  {
+    "id": "v2-fairies-5",
+    "name": "Fern dancer",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 0,
+    "row": 1
+  },
+  {
+    "id": "v2-fairies-6",
+    "name": "Sleeping leaf fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 1,
+    "row": 1
+  },
+  {
+    "id": "v2-fairies-7",
+    "name": "Toadstool fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 2,
+    "row": 1
+  },
+  {
+    "id": "v2-fairies-8",
+    "name": "Book fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 3,
+    "row": 1
+  },
+  {
+    "id": "v2-fairies-9",
+    "name": "Lantern fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 0,
+    "row": 2
+  },
+  {
+    "id": "v2-fairies-10",
+    "name": "Foxglove fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 1,
+    "row": 2
+  },
+  {
+    "id": "v2-fairies-11",
+    "name": "Pink butterfly fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 2,
+    "row": 2
+  },
+  {
+    "id": "v2-fairies-12",
+    "name": "Daisy fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 3,
+    "row": 2
+  },
+  {
+    "id": "v2-fairies-13",
+    "name": "Lilypad fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 0,
+    "row": 3
+  },
+  {
+    "id": "v2-fairies-14",
+    "name": "Scarlet petal fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 1,
+    "row": 3
+  },
+  {
+    "id": "v2-fairies-15",
+    "name": "Rosebud fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 2,
+    "row": 3
+  },
+  {
+    "id": "v2-fairies-16",
+    "name": "Swing fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 3,
+    "row": 3
+  },
+  {
+    "id": "v2-fairies-17",
+    "name": "Oak fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 0,
+    "row": 4
+  },
+  {
+    "id": "v2-fairies-18",
+    "name": "Violet fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 1,
+    "row": 4
+  },
+  {
+    "id": "v2-fairies-19",
+    "name": "Blossom umbrella fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 2,
+    "row": 4
+  },
+  {
+    "id": "v2-fairies-20",
+    "name": "Lotus fairy",
+    "category": "Fairies",
+    "src": "/stickers-v2/fairies.png",
+    "column": 3,
+    "row": 4
+  },
+  {
+    "id": "v2-lotuses-1",
+    "name": "Crimson lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 0,
+    "row": 0
+  },
+  {
+    "id": "v2-lotuses-2",
+    "name": "Blush lotus pad",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 1,
+    "row": 0
+  },
+  {
+    "id": "v2-lotuses-3",
+    "name": "Lotus side profile",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 2,
+    "row": 0
+  },
+  {
+    "id": "v2-lotuses-4",
+    "name": "Lotus bud",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 3,
+    "row": 0
+  },
+  {
+    "id": "v2-lotuses-5",
+    "name": "Ivory lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 0,
+    "row": 1
+  },
+  {
+    "id": "v2-lotuses-6",
+    "name": "Magenta lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 1,
+    "row": 1
+  },
+  {
+    "id": "v2-lotuses-7",
+    "name": "Twin lotus buds",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 2,
+    "row": 1
+  },
+  {
+    "id": "v2-lotuses-8",
+    "name": "Curled lotus leaf",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 3,
+    "row": 1
+  },
+  {
+    "id": "v2-lotuses-9",
+    "name": "Peach lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 0,
+    "row": 2
+  },
+  {
+    "id": "v2-lotuses-10",
+    "name": "Seedpod lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 1,
+    "row": 2
+  },
+  {
+    "id": "v2-lotuses-11",
+    "name": "Lotus and leaves",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 2,
+    "row": 2
+  },
+  {
+    "id": "v2-lotuses-12",
+    "name": "Lotus medallion",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 3,
+    "row": 2
+  },
+  {
+    "id": "v2-lotuses-13",
+    "name": "Lotus charm",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 0,
+    "row": 3
+  },
+  {
+    "id": "v2-lotuses-14",
+    "name": "Water lily",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 1,
+    "row": 3
+  },
+  {
+    "id": "v2-lotuses-15",
+    "name": "Ink lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 2,
+    "row": 3
+  },
+  {
+    "id": "v2-lotuses-16",
+    "name": "Dragonfly lotus",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 3,
+    "row": 3
+  },
+  {
+    "id": "v2-lotuses-17",
+    "name": "Pearl lotus bud",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 0,
+    "row": 4
+  },
+  {
+    "id": "v2-lotuses-18",
+    "name": "Lotus spray",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 1,
+    "row": 4
+  },
+  {
+    "id": "v2-lotuses-19",
+    "name": "Lotus stamp",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 2,
+    "row": 4
+  },
+  {
+    "id": "v2-lotuses-20",
+    "name": "Lotus garland",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotuses.png",
+    "column": 3,
+    "row": 4
+  },
+  {
+    "id": "v2-garden-1",
+    "name": "Moss gold frame",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 0,
+    "row": 0
+  },
+  {
+    "id": "v2-garden-2",
+    "name": "Rose birdcage",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 1,
+    "row": 0
+  },
+  {
+    "id": "v2-garden-3",
+    "name": "Lantern tree home",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 2,
+    "row": 0
+  },
+  {
+    "id": "v2-garden-4",
+    "name": "Pink butterfly",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 3,
+    "row": 0
+  },
+  {
+    "id": "v2-garden-5",
+    "name": "Peach butterfly",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 0,
+    "row": 1
+  },
+  {
+    "id": "v2-garden-6",
+    "name": "Antique sun",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 1,
+    "row": 1
+  },
+  {
+    "id": "v2-garden-7",
+    "name": "Flowering grotto",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 2,
+    "row": 1
+  },
+  {
+    "id": "v2-garden-8",
+    "name": "Blossom branch",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 3,
+    "row": 1
+  },
+  {
+    "id": "v2-garden-9",
+    "name": "Garden bridge",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 0,
+    "row": 2
+  },
+  {
+    "id": "v2-garden-10",
+    "name": "Fairy signpost",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 1,
+    "row": 2
+  },
+  {
+    "id": "v2-garden-11",
+    "name": "Ivy key",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 2,
+    "row": 2
+  },
+  {
+    "id": "v2-garden-12",
+    "name": "Flower locket",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 3,
+    "row": 2
+  },
+  {
+    "id": "v2-garden-13",
+    "name": "Fern mirror",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 0,
+    "row": 3
+  },
+  {
+    "id": "v2-garden-14",
+    "name": "Moth lantern",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 1,
+    "row": 3
+  },
+  {
+    "id": "v2-garden-15",
+    "name": "Green teacup",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 2,
+    "row": 3
+  },
+  {
+    "id": "v2-garden-16",
+    "name": "Rose teacup",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 3,
+    "row": 3
+  },
+  {
+    "id": "v2-garden-17",
+    "name": "Lily teapot",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 0,
+    "row": 4
+  },
+  {
+    "id": "v2-garden-18",
+    "name": "Antique books",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 1,
+    "row": 4
+  },
+  {
+    "id": "v2-garden-19",
+    "name": "Botanical bottle",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 2,
+    "row": 4
+  },
+  {
+    "id": "v2-garden-20",
+    "name": "Ivy crescent",
+    "category": "Enchanted garden",
+    "src": "/stickers-v2/garden.png",
+    "column": 3,
+    "row": 4
+  },
+  {
+    "id": "v2-botanicals-1",
+    "name": "Climbing rose",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 0,
+    "row": 0
+  },
+  {
+    "id": "v2-botanicals-2",
+    "name": "White lilies",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 1,
+    "row": 0
+  },
+  {
+    "id": "v2-botanicals-3",
+    "name": "Foxglove sprig",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 2,
+    "row": 0
+  },
+  {
+    "id": "v2-botanicals-4",
+    "name": "Violet bouquet",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 3,
+    "row": 0
+  },
+  {
+    "id": "v2-botanicals-5",
+    "name": "Bluebells",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 0,
+    "row": 1
+  },
+  {
+    "id": "v2-botanicals-6",
+    "name": "Primrose posy",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 1,
+    "row": 1
+  },
+  {
+    "id": "v2-botanicals-7",
+    "name": "Flowering ivy",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 2,
+    "row": 1
+  },
+  {
+    "id": "v2-botanicals-8",
+    "name": "Fern frond",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 3,
+    "row": 1
+  },
+  {
+    "id": "v2-botanicals-9",
+    "name": "Cherry blossoms",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 0,
+    "row": 2
+  },
+  {
+    "id": "v2-botanicals-10",
+    "name": "Forget-me-nots",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 1,
+    "row": 2
+  },
+  {
+    "id": "v2-botanicals-11",
+    "name": "Four leaf clover",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 2,
+    "row": 2
+  },
+  {
+    "id": "v2-botanicals-12",
+    "name": "Lavender bundle",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 3,
+    "row": 2
+  },
+  {
+    "id": "v2-botanicals-13",
+    "name": "Hydrangea",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 0,
+    "row": 3
+  },
+  {
+    "id": "v2-botanicals-14",
+    "name": "Dried rose",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 1,
+    "row": 3
+  },
+  {
+    "id": "v2-botanicals-15",
+    "name": "Camellia",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 2,
+    "row": 3
+  },
+  {
+    "id": "v2-botanicals-16",
+    "name": "Sweet peas",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 3,
+    "row": 3
+  },
+  {
+    "id": "v2-botanicals-17",
+    "name": "Magnolia",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 0,
+    "row": 4
+  },
+  {
+    "id": "v2-botanicals-18",
+    "name": "Daisy bouquet",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 1,
+    "row": 4
+  },
+  {
+    "id": "v2-botanicals-19",
+    "name": "Woodland strawberries",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 2,
+    "row": 4
+  },
+  {
+    "id": "v2-botanicals-20",
+    "name": "Rose moth",
+    "category": "Flowers",
+    "src": "/stickers-v2/botanicals.png",
+    "column": 3,
+    "row": 4
+  },
+  {
+    "id": "v2-keepsakes-1",
+    "name": "Rose washi tape",
+    "category": "Tapes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 0,
+    "row": 0
+  },
+  {
+    "id": "v2-keepsakes-2",
+    "name": "Fern washi tape",
+    "category": "Tapes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 1,
+    "row": 0
+  },
+  {
+    "id": "v2-keepsakes-3",
+    "name": "Ivory lace tape",
+    "category": "Tapes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 2,
+    "row": 0
+  },
+  {
+    "id": "v2-keepsakes-4",
+    "name": "Pink floral tape",
+    "category": "Tapes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 3,
+    "row": 0
+  },
+  {
+    "id": "v2-keepsakes-5",
+    "name": "Celestial tape",
+    "category": "Tapes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 0,
+    "row": 1
+  },
+  {
+    "id": "v2-keepsakes-6",
+    "name": "Gingham tape",
+    "category": "Tapes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 1,
+    "row": 1
+  },
+  {
+    "id": "v2-keepsakes-7",
+    "name": "Lotus bookmark",
+    "category": "Bookmarks",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 2,
+    "row": 1
+  },
+  {
+    "id": "v2-keepsakes-8",
+    "name": "Fairy bookmark",
+    "category": "Bookmarks",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 3,
+    "row": 1
+  },
+  {
+    "id": "v2-keepsakes-9",
+    "name": "Fern bookmark",
+    "category": "Bookmarks",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 0,
+    "row": 2
+  },
+  {
+    "id": "v2-keepsakes-10",
+    "name": "Lace rose bookmark",
+    "category": "Bookmarks",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 1,
+    "row": 2
+  },
+  {
+    "id": "v2-keepsakes-11",
+    "name": "Pink silk bow",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 2,
+    "row": 2
+  },
+  {
+    "id": "v2-keepsakes-12",
+    "name": "Sage velvet bow",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 3,
+    "row": 2
+  },
+  {
+    "id": "v2-keepsakes-13",
+    "name": "Cream lace bow",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 0,
+    "row": 3
+  },
+  {
+    "id": "v2-keepsakes-14",
+    "name": "Rose wax seal",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 1,
+    "row": 3
+  },
+  {
+    "id": "v2-keepsakes-15",
+    "name": "Botanical wax seal",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 2,
+    "row": 3
+  },
+  {
+    "id": "v2-keepsakes-16",
+    "name": "Pink journal card",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 3,
+    "row": 3
+  },
+  {
+    "id": "v2-keepsakes-17",
+    "name": "Floral envelope",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 0,
+    "row": 4
+  },
+  {
+    "id": "v2-keepsakes-18",
+    "name": "Pocket watch",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 1,
+    "row": 4
+  },
+  {
+    "id": "v2-keepsakes-19",
+    "name": "Lotus postcard",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 2,
+    "row": 4
+  },
+  {
+    "id": "v2-keepsakes-20",
+    "name": "Antique veena",
+    "category": "Keepsakes",
+    "src": "/stickers-v2/keepsakes.png",
+    "column": 3,
+    "row": 4
+  },
+  {
+    "id": "v2-lotus-vine",
+    "name": "Trailing pink lotus vine",
+    "category": "Lotuses",
+    "src": "/stickers-v2/lotus-vine.png",
+    "column": 0,
+    "row": 0,
+    "single": true
+  }
+]
