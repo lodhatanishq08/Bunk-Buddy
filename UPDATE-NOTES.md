@@ -1,4 +1,14 @@
-# Bunkbuddy update — 21 September 2026
+# Bunkbuddy update — 3 October 2026
+
+The latest local changes replace demo login with individual Supabase username/password accounts, improve scrapbook controls and page folds on phones, and add cassette removal with Undo. The scrapbook artwork and theme are preserved.
+
+Read [ACCOUNT-SETUP.md](ACCOUNT-SETUP.md) before pushing this update. Supabase connectivity is unverified; the username migration, owner setup, Vercel variables and email settings must be completed. These changes have not been pushed or deployed by this session. Old demo credentials no longer work in the updated code.
+
+Build, TypeScript, eight tests and local browser checks passed. ESLint is blocked by an existing missing installed dependency. Account content remains browser-local, separated by account ID; it is not cloud-synced.
+
+The following notes are historical and describe the previous release.
+
+## Previous update — 21 September 2026
 
 The updated application is in `app` beside this file. The Desktop application was outside this task's writable workspace and has not been modified.
 

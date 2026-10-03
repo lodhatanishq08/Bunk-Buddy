@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "test": "node --experimental-strip-types --test src/lib/scrapbook.test.ts"
+    "test": "node --experimental-strip-types --test src/lib/scrapbook.test.ts src/lib/accounts.test.ts",
+    "check:setup": "node scripts/check-setup.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",

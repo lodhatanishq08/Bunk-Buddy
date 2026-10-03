@@ -1,10 +1,12 @@
 # Bunkbuddy — Complete Project Handoff
 
 **Prepared:** 21 September 2026  
-**Updated:** 23 September 2026  
+**Updated:** 3 October 2026
 **Scope:** Project decisions, requests, implementation, troubleshooting, and current state from the complete conversation. This is a structured handoff, not a verbatim chat transcript.
 
 > **Current direction:** Attendance, Courses, and Bunk Planner have been retired completely from the active application. Their formulas, screenshots, and original requirements remain later in this document only as historical context. The current product is a private personal workspace containing Home, Tasks, Journal, Movies, and Scrapbook.
+
+> **Latest implementation:** See [ACCOUNT-SETUP.md](ACCOUNT-SETUP.md) for the new Supabase username/password login, owner invitations, account-specific browser storage, phone scrapbook drawer/page folding and cassette deletion with Undo. Supabase connectivity is unverified, and the new changes have not been pushed or deployed. Demo credentials mentioned later are historical and have been removed from the current code.
 
 ## 1. What this project is
 
@@ -12,7 +14,7 @@ Bunkbuddy began as a private website for a student and a few friends to manually
 
 The owner is new to frontend, backend, GitHub, and running a website. Instructions should be practical, beginner-friendly, and specific to Windows PowerShell.
 
-**Current reality:** the website is a local demo. Most information is stored in the current browser. Supabase scaffolding exists, but the complete invite-only, separate-user cloud application has not been finished or verified. The latest editable application is the `app` folder inside this workspace.
+**Current reality:** the user has deployed the previous version to Vercel. The latest code in `app` implements real Supabase accounts and has passed local tests with synthetic accounts. The real database migration, owner configuration and live deployment still require setup/verification. Content remains stored in the current browser under each account ID; cloud synchronization is not implemented.
 
 ## 2. Project locations — important
 

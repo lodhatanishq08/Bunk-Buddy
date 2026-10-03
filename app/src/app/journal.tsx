@@ -1,8 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
-const storageKey="bunkbuddy-journal-v1";
+import { userStorageKey } from "@/lib/user-storage";
 function localDate(){const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");}
-export default function Journal({legacyReflection}:{legacyReflection:string}){
+export default function Journal({legacyReflection,userId}:{legacyReflection:string;userId:string}){
+ const storageKey=userStorageKey(userId,"journal");
  const [date,setDate]=useState("");
  const [entries,setEntries]=useState<Record<string,string>>({});
  const [ready,setReady]=useState(false);
@@ -15,7 +16,7 @@ export default function Journal({legacyReflection}:{legacyReflection:string}){
    else if(legacyReflection)setEntries({[day]:legacyReflection});
    setStatus("Saved in this browser");setReady(true);
   }catch{setStatus("Your saved journal could not be opened. Please refresh before writing.");}
- },[legacyReflection]);
+ },[legacyReflection,storageKey]);
  function write(value:string){
   const next={...entries,[date]:value};setEntries(next);
   try{localStorage.setItem(storageKey,JSON.stringify(next));setStatus("Saved in this browser");}

@@ -1,33 +1,33 @@
-# Campus Compass
+# Bunkbuddy
 
-A private student dashboard for attendance, bunk planning, daily tasks, and reflections.
+A personal workspace with Home, Tasks, Journal, Movies and Scrapbook. Attendance, Courses and Bunk Planner have been retired.
 
-## Start locally
+## Accounts and deployment
 
-1. Install Node.js 24 LTS with npm available in your terminal.
-2. From this folder, run `npm install` and then `npm run dev`.
-3. Open `http://localhost:3000`.
+Start with [ACCOUNT-SETUP.md](../ACCOUNT-SETUP.md). It covers checking or creating Supabase, running the username migration, creating the owner account, invitation emails, and publishing through GitHub Desktop and Vercel.
 
-The dashboard runs in demo mode first and stores your changes in this browser. Use **Restore demo data** to reset it.
+The app uses separate username/password accounts through Supabase Auth. Demo login has been removed. Tasks, writing, movie shelves and scrapbook content remain local to each browser, separated by account ID. There is no cloud content sync yet.
 
-Use npm and commit `package-lock.json` to keep dependency installs consistent. Run `npm audit`, `npm run lint`, `npm test`, and `npm run build` to verify changes. For a reproducible reinstall, use `npm ci`; there is no need to manually delete `node_modules`.
+## Run locally in PowerShell
 
-## Attendance rules
+Use a supported Node.js installation. From this folder, run one line at a time:
 
-- Course percentage = `(classes attended / total classes) × 100`, rounded to one decimal.
-- Class-type percentage = average of its course percentages, rounded to one decimal.
-- Overall percentage = average of populated RTU, Lab, and Training percentages, rounded to one decimal.
-- The bunk planner changes one selected course at a time and keeps that course's class-type average at or above its class-type target.
+```powershell
+npm.cmd install
+npm.cmd run check:setup
+npm.cmd run dev
+```
 
-## Enable private accounts and cloud data
+Open http://localhost:3000 and keep the terminal open. Account login requires real Supabase settings in `.env.local`; use `.env.example` as a template. Do not commit secrets. The setup check does not inspect Vercel’s settings.
 
-1. Create a Supabase project and copy `.env.example` to `.env.local`.
-2. Add the project URL, publishable key, service-role key, and app URL. Never expose the service-role key in browser code or commit `.env.local`.
-3. Run `supabase/schema.sql` in the Supabase SQL Editor.
-4. Use server-side owner actions to add approved email addresses and send invitation emails. The schema keeps every course, task, target, and reflection private through row-level security.
+## Checks
 
-## GitHub workflow
+```powershell
+npm.cmd test
+npm.cmd run build
+npm.cmd run lint
+```
 
-Use GitHub Desktop: **File → Add Local Repository**, select this folder, then **Publish repository** with **Keep this code private** selected. Make focused commits such as `add attendance calculations`, `build dashboard`, and `add Supabase schema`.
+The local developer service in `scripts/auth-fixture.mjs` is used only for isolated authentication UI tests. It is never used by the app by default and must not be configured on Vercel.
 
-No GitHub extensions are required for the first version.
+For production, Vercel’s repository root directory is `app`. Follow the setup guide before committing and pushing the authentication update.

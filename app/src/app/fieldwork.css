@@ -1,4 +1,7 @@
 /* Scoped to the everyday workspace. Scrapbook retains its original palette. */
+.account-help{font-size:12px;line-height:1.7;color:#b5beac;margin-top:24px}.account-link{display:block;color:inherit;margin:12px 0;font-size:12px}.legacy-import{padding:16px;border:1px solid var(--line);margin:0 0 20px;font-size:12px}.legacy-import p{line-height:1.7}.movie-feedback{text-align:center}.movie-feedback .movie-message{margin-bottom:8px}.remove-cassette{margin-left:8px}.movie-dialog p{line-height:1.7;margin:16px 0}.movie-dialog button{min-height:44px}
+@media(max-width:760px){.sidebar-bottom .account-link{display:none}.movie-detail-copy>.btn{margin:8px 8px 0 0}.movie-dialog{max-height:85dvh;overflow:auto}}
+.mobile-owner-link{display:none}@media(max-width:760px){.mobile-owner-link{display:flex;align-items:center;min-height:44px;margin-bottom:12px;color:inherit;font-size:13px;text-decoration:underline;text-underline-offset:4px}}
 .field-workspace,.login-layout{--ink:#ecece5;--muted:#a8aea4;--line:#394039;--surface:#252c28;--page:#1b211e;--blue:#c4b27d;--blue-soft:#373c30;color:var(--ink);background:var(--page);min-height:100vh;color-scheme:dark}
 .field-workspace .sidebar{background:#131915}.field-workspace .brand-mark,.login-layout .brand-mark{background:#b6a473;color:#182019;border-radius:4px}
 .field-workspace .nav-item{border-radius:4px}.field-workspace .nav-item.selected{background:#b9c098;color:#1c231d}

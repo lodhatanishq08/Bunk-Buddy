@@ -6,6 +6,7 @@ import "./tapes-journal.css";
 import "./scrapbook.css";
 import "./scrapbook-vintage.css";
 import "./fieldwork.css";
+import "./scrapbook-mobile.css";
 
 export const metadata: Metadata = {
   title: "Bunkbuddy | Your daily space",

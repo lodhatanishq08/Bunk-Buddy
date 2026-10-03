@@ -40,19 +40,19 @@ function database() {
   });
   return connection;
 }
-export async function readBook(): Promise<ScrapbookData> {
+export async function readBook(userId: string): Promise<ScrapbookData> {
   const db = await database();
   return new Promise((resolve,reject)=>{
-    const request = db.transaction('books','readonly').objectStore('books').get('personal');
+    const request = db.transaction('books','readonly').objectStore('books').get(userId);
     request.onsuccess = () => { try { resolve(request.result ? validateBackup(request.result) : blankBook()); } catch(e) { reject(e); } };
     request.onerror = () => reject(request.error);
   });
 }
-export async function writeBook(book: ScrapbookData) {
+export async function writeBook(book: ScrapbookData, userId: string) {
   const db = await database();
   return new Promise<void>((resolve,reject)=>{
     const tx = db.transaction('books','readwrite');
-    tx.objectStore('books').put(book,'personal');
+    tx.objectStore('books').put(book,userId);
     tx.oncomplete = () => resolve();
     tx.onerror = () => reject(tx.error);
     tx.onabort = () => reject(tx.error);
