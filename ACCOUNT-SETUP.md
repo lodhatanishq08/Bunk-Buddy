@@ -78,22 +78,27 @@ In Supabase Authentication settings:
 2. Turn **Allow new users to sign up** off. Friends join through owner invitations.
 3. Under **URL Configuration**, set **Site URL** to the same stable production address as `NEXT_PUBLIC_APP_URL`.
 4. Add that address followed by `/account/setup` to the redirect allow list.
-5. In **Email Templates → Invite user**, use this link in the invitation email:
+5. In **Email Templates → Invite user**, replace the template with this two-link email:
 
 ```html
 <h2>Your Bunkbuddy invitation</h2>
 <p>Your username is {{ .Data.username }}.</p>
-<p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&amp;type=invite">Choose your password</a></p>
+<p><a href="{{ .SiteURL }}/account/invitation?token_hash={{ .TokenHash }}&amp;type=invite">Set up my password</a></p>
+<p>This private setup link expires and can only be used once.</p>
+<hr>
+<p>Already set up your account?</p>
+<p><a href="{{ .SiteURL }}/login">Open Bunkbuddy login</a></p>
 ```
 
 6. In **Email Templates → Reset password**, use:
 
 ```html
 <h2>Reset your Bunkbuddy password</h2>
-<p><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&amp;type=recovery">Choose a new password</a></p>
+<p><a href="{{ .SiteURL }}/account/invitation?token_hash={{ .TokenHash }}&amp;type=recovery">Choose a new password</a></p>
+<p><a href="{{ .SiteURL }}/login">Open Bunkbuddy login</a></p>
 ```
 
-These links use the app’s `/auth/confirm` handler so it can establish the session before opening the password form. Template variables are documented by [Supabase](https://supabase.com/docs/guides/auth/auth-email-templates).
+The first link opens a safe confirmation page. The token is consumed only when the person presses **Continue to password setup**, which prevents email security scanners from using it first. After saving a password, the app signs the person out and sends them to the permanent login page. Entering the same username and email in the owner invitation form later sends a fresh password setup email instead of failing as a duplicate. Template variables are documented by [Supabase](https://supabase.com/docs/guides/auth/auth-email-templates).
 
 To email invitations to friends, configure a mail provider under **Authentication → SMTP Settings**. Supabase’s default sender is restricted to project-team addresses and is intended for testing. Do not give friends access to your Supabase dashboard to bypass this restriction. Follow [Supabase’s custom SMTP guide](https://supabase.com/docs/guides/auth/auth-smtp) for the sender configuration. You can sign in with your own manually created account before configuring invitation delivery.
 

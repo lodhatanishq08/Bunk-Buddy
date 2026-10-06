@@ -12,7 +12,7 @@ export default function PasswordForm() {
       const response = await fetch("/api/auth/password", { method: "POST", body: form });
       const data = await response.json();
       if (!response.ok) setError(data.error ?? "Could not save your password.");
-      else window.location.assign("/");
+      else window.location.assign("/login?account=ready");
     } catch { setError("Could not connect. Please try again."); }
     finally { setPending(false); }
   }
